@@ -76,7 +76,7 @@ Maze Generator by oppenheimj
 
 ## 4. Project Structure (프로젝트 구조)
 /NeverEndMaze
-    ├── Main.java // 전체 실행 및 연계 파일
+     ├── Main.java // 전체 실행 및 연계 파일
 ├── DifficultyPanel.java // 난이도 선택 UI
 ├── ImageUtil.java // 1인칭 시점 이미지 로드
 ├── MazeAnalyzer.java // 플레이어 위치 기반 미로 분석
