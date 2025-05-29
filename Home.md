@@ -41,3 +41,55 @@ Maze Generator by oppenheimj
 게임을 좋아하는 일반 사용자
 
 ---
+
+## 2. Getting Started (시작하기)
+
+**필수 조건 / 개발 환경**:
+- Java 17.0.14 이상
+
+**설치 및 실행 방법**:
+1. 본 저장소를 클론합니다.
+2. IntelliJ, Eclipse, VSCode 등 자바 IDE로 프로젝트를 엽니다.
+3. `ImageUtil.java` 파일에서 `MazeImage` 폴더의 경로를 설정합니다.
+4. `Main.java` 파일을 실행합니다.
+
+---
+
+## 3. Usage (사용법)
+
+**실행 순서**:
+1. `Main.java` 실행 시 난이도 설정 화면이 표시됩니다.
+2. 원하는 난이도를 선택하면 미로가 생성되며 1인칭 시점으로 게임이 시작됩니다.
+3. 조작법:
+   - 앞으로: `W`
+   - 뒤로: `S`
+   - 왼쪽: `A`
+   - 오른쪽: `D`
+4. 시점 전환: `M` 키를 눌러 1인칭 ↔ 3인칭 시점 전환
+
+**게임 화면 예시**:
+- 난이도 설정 화면
+- 1인칭 시점 화면
+- 3인칭 미로 전체 시점
+
+---
+
+## 4. Project Structure (프로젝트 구조)
+/NeverEndMaze
+ㄴ Main.java // 전체 실행 및 연계 파일
+ㄴ DifficultyPanel.java // 난이도 선택 UI
+ㄴ ImageUtil.java // 1인칭 시점 이미지 로드
+ㄴ MazeAnalyzer.java // 플레이어 위치 기반 미로 분석
+├── MazeGame.java // 게임 UI 인터페이스
+├── MazeGenerator.java // 미로 랜덤 생성 알고리즘
+├── Node.java // 미로 노드 정의
+└── MazeImage/ // 1인칭 시점 이미지 리소스
+├── +.png
+├── deadend.png
+├── left.png
+├── right.png
+├── T.png
+├── t_right.png
+├── t_left.png
+├── up.png
+└── wall.png
