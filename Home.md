@@ -84,7 +84,7 @@ Maze Generator by oppenheimj
     ├── MazeGenerator.java // 미로 랜덤 생성 알고리즘
     ├── Node.java // 미로 노드 정의
     └── MazeImage/ // 1인칭 시점 이미지 리소스
-      ├── +.png
+'''├── +.png'''
       ├── deadend.png
       ├── left.png
       ├── right.png
