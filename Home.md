@@ -76,37 +76,37 @@ Maze Generator by oppenheimj
 
 ## 4. Project Structure (프로젝트 구조)
 /NeverEndMaze
-├── Main.java // 전체 실행 및 연계 파일
+  ├── Main.java // 전체 실행 및 연계 파일
 
-├── DifficultyPanel.java // 난이도 선택 UI
+  ├── DifficultyPanel.java // 난이도 선택 UI
 
-├── ImageUtil.java // 1인칭 시점 이미지 로드
+  ├── ImageUtil.java // 1인칭 시점 이미지 로드
 
-├── MazeAnalyzer.java // 플레이어 위치 기반 미로 분석
+  ├── MazeAnalyzer.java // 플레이어 위치 기반 미로 분석
 
-├── MazeGame.java // 게임 UI 인터페이스
+  ├── MazeGame.java // 게임 UI 인터페이스
 
-├── MazeGenerator.java // 미로 랜덤 생성 알고리즘
+  ├── MazeGenerator.java // 미로 랜덤 생성 알고리즘
 
-├── Node.java // 미로 노드 정의
+  ├── Node.java // 미로 노드 정의
 
-└── MazeImage/ // 1인칭 시점 이미지 리소스
+  └── MazeImage/ // 1인칭 시점 이미지 리소스
 
- ├── +.png
+    ├── +.png
 
- ├── deadend.png
+    ├── deadend.png
 
- ├── left.png
+    ├── left.png
 
- ├── right.png
+    ├── right.png
 
- ├── T.png
+    ├── T.png
 
- ├── t_right.png
+    ├── t_right.png
 
- ├── t_left.png
+    ├── t_left.png
 
- ├── up.png
+    ├── up.png
 
- └── wall.png
+    └── wall.png
 
